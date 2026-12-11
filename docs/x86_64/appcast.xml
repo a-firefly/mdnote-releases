@@ -4,15 +4,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>mdnote</title>
         <item>
-            <title>1.0</title>
-            <pubDate>Fri, 11 Dec 2026 09:59:18 +0800</pubDate>
-            <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <title>1.0.1</title>
+            <pubDate>Fri, 11 Dec 2026 14:54:13 +0800</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.1.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/a-firefly/mdnote-releases/releases/download/v1.0-1-x86_64/mdnote-1.0-1-x86_64.zip" length="6677476" type="application/octet-stream" sparkle:edSignature="pfNDDO1iBAZPTBsgGS34S0TrGroruQSECKXmOrgIvjW0rVaQXfucfRiEiRNG2Mf+8cGnAhfiPSgUINt3pPMuDA=="></enclosure>
+            <description sparkle:format="markdown"><![CDATA[1. 优化UI
+2. 支持拖拽导入markdown笔记
+3. 支持使用mdnote作为打开markdown文件的软件
+]]></description>
+            <enclosure url="https://github.com/a-firefly/mdnote-releases/releases/download/v1.0.1-2-x86_64/mdnote-1.0.1-2-x86_64.zip" length="6677500" type="application/octet-stream" sparkle:edSignature="B/cLWQDtEFBTxSXiN5v3sEzP4rL/K3ZAHZT3iaeHfS6O8Glz9iABwZgvwbPnWIeTMDoL0+3IvpfUdavJj4YDAw=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: AX9Vx3n6CvcXBksSjKBp6E22U64jKaEoly2mfC595SGnCPV50tqRMgx+AiDAkInlm+ntUS+ICpZdjzCnmlrdCA==
-length: 1057
+edSignature: 06jhN5TCtskU9s3ao4ZghZsK/EhYNjAU0ZOgrKp8UL0ADZfVU3eMVMNW23akgRip9+t8dL4oP/IdhosniU/1DQ==
+length: 1248
 -->
