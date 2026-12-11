@@ -1,12 +1,18 @@
-<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-  <channel>
-    <title>mdnote — x86_64</title>
-    <link>https://a-firefly.github.io/mdnote-releases/x86_64/appcast.xml</link>
-    <description>Stable macOS releases for x86_64.</description>
-  </channel>
+    <channel>
+        <title>mdnote</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Fri, 11 Dec 2026 09:59:18 +0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.1.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/a-firefly/mdnote-releases/releases/download/v1.0-1-x86_64/mdnote-1.0-1-x86_64.zip" length="6677476" type="application/octet-stream" sparkle:edSignature="pfNDDO1iBAZPTBsgGS34S0TrGroruQSECKXmOrgIvjW0rVaQXfucfRiEiRNG2Mf+8cGnAhfiPSgUINt3pPMuDA=="></enclosure>
+        </item>
+    </channel>
 </rss><!-- sparkle-signatures:
-edSignature: rrI2q6qNNJe8aWAZG42jupH6Tq7K61kXYfZc1S4IHPR3RtcJpoUGWXkWecK64G7FE1zueB5eLy8Ruk154WhIBg==
-length: 592
+edSignature: AX9Vx3n6CvcXBksSjKBp6E22U64jKaEoly2mfC595SGnCPV50tqRMgx+AiDAkInlm+ntUS+ICpZdjzCnmlrdCA==
+length: 1057
 -->
